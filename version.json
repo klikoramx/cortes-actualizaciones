@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.7.2",
-  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.7.2.apk",
-  "sha256": "8d8cbaf7430ca3460e80c271c61bd7f95108dc7e006ad15f7127b10b01ae8f8f",
-  "novedades": "Pega el texto de tu proveedor, suma tu porcentaje de ganancia y pon la llanta en la cotización. Mandar le pide a WhatsApp abrir el chat del cliente."
+  "versionCode": 13,
+  "versionName": "1.7.3",
+  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.7.3.apk",
+  "sha256": "a84120101b42807a509aebea8ecbf900582227637c4d37f0fd601d518da0a636",
+  "novedades": "Pega muchos mensajes del proveedor juntos, en cualquier formato. Elimina lo que quedó sin terminar desde la lista y las notas de venta en un paso."
 }
