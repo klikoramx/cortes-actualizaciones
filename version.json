@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.7.0",
-  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.7.0.apk",
-  "sha256": "5bdd33489c1d160cbd5b5ad1a3be59aa4a240eb84e98e9b46ce0b4b7060f4f2d",
-  "novedades": "La app ya se actualiza sola, sin que tengas que instalar nada a mano."
+  "versionCode": 11,
+  "versionName": "1.7.1",
+  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.7.1.apk",
+  "sha256": "799ee9f04c4916ae5b63cb210766dccf9d136fa2bdcab1058160f92189547727",
+  "novedades": "La hora de la cita se elige con una rueda, puedes reprogramar o cancelar citas desde el inicio, y ahí también está Comparar llantas."
 }
