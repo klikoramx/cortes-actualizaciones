@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.7.1",
-  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.7.1.apk",
-  "sha256": "799ee9f04c4916ae5b63cb210766dccf9d136fa2bdcab1058160f92189547727",
-  "novedades": "La hora de la cita se elige con una rueda, puedes reprogramar o cancelar citas desde el inicio, y ahí también está Comparar llantas."
+  "versionCode": 12,
+  "versionName": "1.7.2",
+  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.7.2.apk",
+  "sha256": "8d8cbaf7430ca3460e80c271c61bd7f95108dc7e006ad15f7127b10b01ae8f8f",
+  "novedades": "Pega el texto de tu proveedor, suma tu porcentaje de ganancia y pon la llanta en la cotización. Mandar le pide a WhatsApp abrir el chat del cliente."
 }
