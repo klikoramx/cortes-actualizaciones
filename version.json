@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.7.3",
-  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.7.3.apk",
-  "sha256": "a84120101b42807a509aebea8ecbf900582227637c4d37f0fd601d518da0a636",
-  "novedades": "Pega muchos mensajes del proveedor juntos, en cualquier formato. Elimina lo que quedó sin terminar desde la lista y las notas de venta en un paso."
+  "versionCode": 14,
+  "versionName": "1.7.4",
+  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.7.4.apk",
+  "sha256": "cf40827553e9ccb8ea8210747ada9c4f51756aab1a5b7d032e20d3bfcae46d08",
+  "novedades": "Marca varias llantas del proveedor, o selecciona todas, y agrégalas juntas con Continuar."
 }
