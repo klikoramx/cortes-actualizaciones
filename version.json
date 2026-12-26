@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.7.4",
-  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.7.4.apk",
-  "sha256": "cf40827553e9ccb8ea8210747ada9c4f51756aab1a5b7d032e20d3bfcae46d08",
-  "novedades": "Marca varias llantas del proveedor, o selecciona todas, y agrégalas juntas con Continuar."
+  "versionCode": 15,
+  "versionName": "1.7.5",
+  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.7.5.apk",
+  "sha256": "19c30098821e9b5f35892a5d13654bc54132aee04f2ed32ae15fc24675ff4871",
+  "novedades": "Agrega todo tu inventario de una vez pegando una lista. Las llantas pueden ir sin precio: se los pones al vender."
 }
