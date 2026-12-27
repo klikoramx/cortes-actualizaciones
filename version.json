@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.7.5",
-  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.7.5.apk",
-  "sha256": "19c30098821e9b5f35892a5d13654bc54132aee04f2ed32ae15fc24675ff4871",
-  "novedades": "Agrega todo tu inventario de una vez pegando una lista. Las llantas pueden ir sin precio: se los pones al vender."
+  "versionCode": 16,
+  "versionName": "1.7.6",
+  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.7.6.apk",
+  "sha256": "56417e4a89e609232eecda806039c74d380db3d133129bf2304ffc9c03c2de12",
+  "novedades": "El logo de Klikora ahora lleva los colores de la app: negro, blanco y rojo."
 }
