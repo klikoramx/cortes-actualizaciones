@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.7.6",
-  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.7.6.apk",
-  "sha256": "56417e4a89e609232eecda806039c74d380db3d133129bf2304ffc9c03c2de12",
-  "novedades": "El logo de Klikora ahora lleva los colores de la app: negro, blanco y rojo."
+  "versionCode": 17,
+  "versionName": "1.7.7",
+  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.7.7.apk",
+  "sha256": "9d0c3fe5164a191546386840fd0cf170df0cedf9c79c29e893c036e48147bf33",
+  "novedades": "Ahora puedes poner hasta 10 fotos en cada llanta, y agregar en la cotización las fotos que te manda el proveedor. Salen en el PDF."
 }
