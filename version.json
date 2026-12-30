@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.7.7",
-  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.7.7.apk",
-  "sha256": "9d0c3fe5164a191546386840fd0cf170df0cedf9c79c29e893c036e48147bf33",
-  "novedades": "Ahora puedes poner hasta 10 fotos en cada llanta, y agregar en la cotización las fotos que te manda el proveedor. Salen en el PDF."
+  "versionCode": 18,
+  "versionName": "1.7.8",
+  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.7.8.apk",
+  "sha256": "bc2d0045c42834c6248e8c72a105489487fb31c7725eda63f7337c194c377209",
+  "novedades": "Al imprimir ya puedes elegir el tamaño: carta, media carta, ticket de 80 mm o ticket de 58 mm. Y el domicilio del negocio sale en las notas y cotizaciones nuevas."
 }
