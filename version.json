@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.7.8",
-  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.7.8.apk",
-  "sha256": "bc2d0045c42834c6248e8c72a105489487fb31c7725eda63f7337c194c377209",
-  "novedades": "Al imprimir ya puedes elegir el tamaño: carta, media carta, ticket de 80 mm o ticket de 58 mm. Y el domicilio del negocio sale en las notas y cotizaciones nuevas."
+  "versionCode": 19,
+  "versionName": "1.7.9",
+  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.7.9.apk",
+  "sha256": "d836501a21c6c44a71f953287fd6bb5f6917cdbcf89054363969bfcfa4c9cf91",
+  "novedades": "Imprimir en cuarto de hoja, botones para agregar hasta arriba, descripción de la llanta, elegir el carro del cliente, continuar lo que dejaste a medias e icono nuevo."
 }
