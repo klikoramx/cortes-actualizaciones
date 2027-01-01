@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.7.9",
-  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.7.9.apk",
-  "sha256": "d836501a21c6c44a71f953287fd6bb5f6917cdbcf89054363969bfcfa4c9cf91",
-  "novedades": "Imprimir en cuarto de hoja, botones para agregar hasta arriba, descripción de la llanta, elegir el carro del cliente, continuar lo que dejaste a medias e icono nuevo."
+  "versionCode": 21,
+  "versionName": "1.9.0",
+  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.9.0.apk",
+  "sha256": "2036f1e83ef7b6d894729942888f7e8a00d61b251a2ee6f9e35ee56aebd62cad",
+  "novedades": "Una sola app con todo: clientes, dinero, gastos, compras, reportes y diseño nuevo."
 }
