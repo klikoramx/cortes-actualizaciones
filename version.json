@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.9.0",
-  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.9.0.apk",
-  "sha256": "2036f1e83ef7b6d894729942888f7e8a00d61b251a2ee6f9e35ee56aebd62cad",
-  "novedades": "Una sola app con todo: clientes, dinero, gastos, compras, reportes y diseño nuevo."
+  "versionCode": 24,
+  "versionName": "1.9.2",
+  "archivo": "https://raw.githubusercontent.com/klikoramx/cortes-actualizaciones/main/CortesTireExpress-1.9.2.apk",
+  "sha256": "a8ef0358832f9c8c439a7305905e564cef60bedec5b38f2b71c4d4415b4cbc42",
+  "novedades": "Las llantas que llegan ya no se pierden, la ganancia de ventas pasadas no cambia y cobras con un toque."
 }
